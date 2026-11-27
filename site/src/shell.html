@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Study site for Data Engineering, Data Visualization, Statistical Data Analysis and Project Management, written in simple English for the AI era.">
+<title>Data Science Study Site</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#shell-main">Skip to content</a>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <h1>Data Science Study Site</h1>
+    <p class="tagline">Four subjects, one place: Data Engineering, Data Visualization, Statistical Data Analysis and Project Management. Written like a senior practitioner, in simple words, for the AI era.</p>
+  </div>
+</header>
+
+<nav class="tabbar" aria-label="Subjects">
+  <div class="tabbar-inner">
+    <div class="tabs" id="shell-tabs" role="tablist" aria-label="Subjects">
+      <button class="tab-btn" type="button" role="tab" id="shell-tabbtn-de" data-tab="tab-de" aria-controls="tab-de" aria-selected="false" tabindex="-1"><span class="tab-full">Data Engineering</span><span class="tab-short">DE</span></button>
+      <button class="tab-btn" type="button" role="tab" id="shell-tabbtn-dv" data-tab="tab-dv" aria-controls="tab-dv" aria-selected="false" tabindex="-1"><span class="tab-full">Data Visualization</span><span class="tab-short">DV</span></button>
+      <button class="tab-btn" type="button" role="tab" id="shell-tabbtn-sda" data-tab="tab-sda" aria-controls="tab-sda" aria-selected="false" tabindex="-1"><span class="tab-full">Statistical Data Analysis</span><span class="tab-short">SDA</span></button>
+      <button class="tab-btn" type="button" role="tab" id="shell-tabbtn-pm" data-tab="tab-pm" aria-controls="tab-pm" aria-selected="false" tabindex="-1"><span class="tab-full">Project Management</span><span class="tab-short">PM</span></button>
+    </div>
+    <div class="tabbar-tools">
+      <button class="btn btn-ghost" type="button" id="shell-home-btn" aria-controls="shell-home"><span class="btn-label-long">Start Here</span><span aria-hidden="true" class="btn-label-short">?</span></button>
+      <button class="btn btn-ghost" type="button" id="shell-theme" aria-label="Switch color theme">Theme</button>
+    </div>
+    <div class="progress" aria-hidden="true"><div id="shell-progress-bar"></div></div>
+  </div>
+</nav>
+
+<section class="home" id="shell-home" aria-labelledby="shell-home-title">
+  <div class="home-inner">
+    <div class="home-head">
+      <div>
+        <h2 id="shell-home-title">Start Here</h2>
+        <p class="lead">This site teaches four subjects. Every lesson answers one question: <strong>how does this skill solve a real business problem?</strong> Read it like a story, not like a list of rules.</p>
+      </div>
+    </div>
+
+    <h3 id="shell-chain-title">The business mindset chain</h3>
+    <p>Every lesson has at least one worked example that follows six steps. The same six steps work at your job, in an interview and in a school project. Learn the chain once and reuse it everywhere.</p>
+
+    <figure class="fig">
+      <svg viewBox="0 0 860 400" role="img" aria-label="Business mindset chain with six boxes in order: 1 Problem, 2 POV, 3 HMW, 4 User story, 5 Solution, 6 Business value. Arrows connect the boxes from left to right and from top to bottom.">
+        <defs>
+          <marker id="shell-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+            <path d="M0 0 L10 5 L0 10 z" fill="#111111"></path>
+          </marker>
+        </defs>
+        <g font-family="system-ui, sans-serif">
+          <rect x="20" y="20" width="240" height="140" rx="10" fill="#f5f5f5" stroke="#111111" stroke-width="2"></rect>
+          <circle cx="48" cy="48" r="15" fill="#111111"></circle>
+          <text x="48" y="53" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">1</text>
+          <text x="72" y="54" font-size="20" font-weight="700" fill="#111111">Problem</text>
+          <text x="36" y="88" font-size="14" fill="#333333">What hurts? For whom?</text>
+          <text x="36" y="110" font-size="14" fill="#333333">Use a fact or a number.</text>
+          <text x="36" y="140" font-size="13" font-style="italic" fill="#555555">Riders wait 14 min for a car.</text>
+
+          <rect x="310" y="20" width="240" height="140" rx="10" fill="#f5f5f5" stroke="#111111" stroke-width="2"></rect>
+          <circle cx="338" cy="48" r="15" fill="#111111"></circle>
+          <text x="338" y="53" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">2</text>
+          <text x="362" y="54" font-size="20" font-weight="700" fill="#111111">POV</text>
+          <text x="326" y="88" font-size="14" fill="#333333">Point of view: one sentence.</text>
+          <text x="326" y="110" font-size="14" fill="#333333">User + need + insight.</text>
+          <text x="326" y="140" font-size="13" font-style="italic" fill="#555555">Riders need a sure ride time.</text>
+
+          <rect x="600" y="20" width="240" height="140" rx="10" fill="#f5f5f5" stroke="#111111" stroke-width="2"></rect>
+          <circle cx="628" cy="48" r="15" fill="#111111"></circle>
+          <text x="628" y="53" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">3</text>
+          <text x="652" y="54" font-size="20" font-weight="700" fill="#111111">HMW</text>
+          <text x="616" y="88" font-size="14" fill="#333333">How might we ...?</text>
+          <text x="616" y="110" font-size="14" fill="#333333">An open question, not an answer.</text>
+          <text x="616" y="140" font-size="13" font-style="italic" fill="#555555">HMW predict demand early?</text>
+
+          <rect x="600" y="230" width="240" height="140" rx="10" fill="#f5f5f5" stroke="#111111" stroke-width="2"></rect>
+          <circle cx="628" cy="258" r="15" fill="#111111"></circle>
+          <text x="628" y="263" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">4</text>
+          <text x="652" y="264" font-size="20" font-weight="700" fill="#111111">User story</text>
+          <text x="616" y="298" font-size="14" fill="#333333">As a ..., I want ...,</text>
+          <text x="616" y="320" font-size="14" fill="#333333">so that ...</text>
+          <text x="616" y="350" font-size="13" font-style="italic" fill="#555555">As a rider, I want an ETA.</text>
+
+          <rect x="310" y="230" width="240" height="140" rx="10" fill="#f5f5f5" stroke="#111111" stroke-width="2"></rect>
+          <circle cx="338" cy="258" r="15" fill="#111111"></circle>
+          <text x="338" y="263" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">5</text>
+          <text x="362" y="264" font-size="20" font-weight="700" fill="#111111">Solution</text>
+          <text x="326" y="298" font-size="14" fill="#333333">The smallest thing that works:</text>
+          <text x="326" y="320" font-size="14" fill="#333333">data, model, chart, plan.</text>
+          <text x="326" y="350" font-size="13" font-style="italic" fill="#555555">A demand forecast pipeline.</text>
+
+          <rect x="20" y="230" width="240" height="140" rx="10" fill="#e8effd" stroke="#1d4ed8" stroke-width="3"></rect>
+          <circle cx="48" cy="258" r="15" fill="#1d4ed8"></circle>
+          <text x="48" y="263" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">6</text>
+          <text x="72" y="264" font-size="20" font-weight="700" fill="#1d4ed8">Business value</text>
+          <text x="36" y="298" font-size="14" fill="#333333">Money, time, risk or trust.</text>
+          <text x="36" y="320" font-size="14" fill="#333333">Always with a number.</text>
+          <text x="36" y="350" font-size="13" font-style="italic" fill="#555555">Wait drops to 6 min.</text>
+
+          <line x1="260" y1="90" x2="306" y2="90" stroke="#111111" stroke-width="3" marker-end="url(#shell-arrow)"></line>
+          <line x1="550" y1="90" x2="596" y2="90" stroke="#111111" stroke-width="3" marker-end="url(#shell-arrow)"></line>
+          <line x1="720" y1="160" x2="720" y2="226" stroke="#111111" stroke-width="3" marker-end="url(#shell-arrow)"></line>
+          <line x1="600" y1="300" x2="554" y2="300" stroke="#111111" stroke-width="3" marker-end="url(#shell-arrow)"></line>
+          <line x1="310" y1="300" x2="264" y2="300" stroke="#111111" stroke-width="3" marker-end="url(#shell-arrow)"></line>
+        </g>
+      </svg>
+      <figcaption>Figure: the six steps. Read the top row from left to right, then the bottom row from right to left. The last box, business value, uses the one accent color because it is the reason the work exists.</figcaption>
+    </figure>
+
+    <p>Here is the chain on one small, real style example. A ride app, like Grab or Uber, has long waits at night.</p>
+    <ol class="biz-flow">
+      <li><b>Problem</b> At 22:00 on Fridays, riders in the city center wait 14 minutes on average. Many cancel and open a rival app.</li>
+      <li><b>POV</b> A Friday night rider needs a sure pick up time, because a late ride ruins the evening and the rider stops trusting the app.</li>
+      <li><b>HMW</b> How might we move drivers to busy areas before the rush starts?</li>
+      <li><b>User story</b> As a rider, I want to see a true pick up time before I book, so that I can decide to wait or to walk to a better corner.</li>
+      <li><b>Solution</b> A pipeline that collects trip events, builds hourly demand by zone, trains a small forecast model and shows a dashboard to the dispatch team.</li>
+      <li><b>Business value</b> Waiting time falls from 14 to 6 minutes, cancellations fall by 20 percent and the company keeps the revenue it was losing.</li>
+    </ol>
+
+    <h3 id="shell-how-title">How to use this site</h3>
+    <div class="card-grid">
+      <div class="card"><h4>1. Pick a tab</h4><p>Use the four buttons at the top. The site remembers your last tab and the link in your address bar, so you can share an exact spot.</p></div>
+      <div class="card"><h4>2. Use the side list</h4><p>The table of contents on the left is built for the tab you are in. It follows you while you scroll. On a phone it sits above the lessons.</p></div>
+      <div class="card"><h4>3. Search lessons</h4><p>Type a word in the search box to hide lessons that do not match. Tick the full text option to search inside the lessons too.</p></div>
+      <div class="card"><h4>4. Practice the answers</h4><p>Click a question to open the model answer. Use Expand all to review, and Collapse all to test yourself.</p></div>
+    </div>
+
+    <h3 id="shell-boxes-title">How to read the colored boxes</h3>
+    <p>The page is black and white first, grey second, with one blue accent. Boxes use a small label so you can scan fast.</p>
+    <div class="card-grid">
+      <div class="card"><h4>Insight and Math</h4><p>The main idea of a lesson, or the formula behind it. Read these first if you are in a hurry.</p></div>
+      <div class="card"><h4>AI, ML, DL, LLM (blue)</h4><p>How the topic connects to machine learning, deep learning, LLMs, RAG and agents. This is where you imagine real use.</p></div>
+      <div class="card"><h4>Career and Interview</h4><p>What jobs use the skill, and the questions you may hear, with model answers you can say out loud.</p></div>
+      <div class="card"><h4>If this happens</h4><p>Real work moments: your boss says something, the data looks wrong, a deadline moves. It shows how to react calmly.</p></div>
+    </div>
+
+    <div class="callout callout-insight">
+      <div class="callout-title">Study tip: one lesson a day</div>
+      <p>Read one lesson. Close the page. Write the six chain steps for it from memory. Then open the page and check. This takes 15 minutes and it is the best way to remember the lesson.</p>
+    </div>
+    <div class="callout callout-career">
+      <div class="callout-title">Why the chain matters at work</div>
+      <p>Managers do not pay for charts, pipelines or models. They pay for a solved problem. When you describe your work as Problem, then Solution, then Business value, people listen. This is how seniors speak in meetings and in interviews.</p>
+    </div>
+
+    <p><button class="btn" type="button" id="shell-start-btn">Start with Data Engineering</button></p>
+  </div>
+</section>
+
+<div class="layout" id="shell-layout">
+  <aside class="toc" id="shell-toc" aria-label="Table of contents">
+    <button class="btn toc-toggle" type="button" id="shell-toc-toggle" aria-expanded="false" aria-controls="shell-toc-body">Table of contents</button>
+    <div class="toc-body" id="shell-toc-body">
+      <p class="toc-heading">In this tab</p>
+      <ul id="shell-toc-list"></ul>
+    </div>
+  </aside>
+
+  <main id="shell-main" tabindex="-1">
+    <div class="toolbar" id="shell-toolbar" role="search">
+      <div class="search">
+        <input type="search" id="shell-search" placeholder="Filter lessons in this tab" aria-label="Filter lessons in this tab" autocomplete="off">
+      </div>
+      <label class="opt"><input type="checkbox" id="shell-search-full"> Search full text</label>
+      <button class="btn" type="button" id="shell-expand">Expand all Q&amp;A</button>
+      <button class="btn" type="button" id="shell-collapse">Collapse all Q&amp;A</button>
+      <p class="toolbar-status" id="shell-status" aria-live="polite"></p>
+    </div>
+
+    <section class="tab-panel" id="tab-de" role="tabpanel" aria-labelledby="shell-tabbtn-de" tabindex="-1" hidden>
+{{include:de-*}}
+    </section>
+
+    <section class="tab-panel" id="tab-dv" role="tabpanel" aria-labelledby="shell-tabbtn-dv" tabindex="-1" hidden>
+{{include:dv-*}}
+    </section>
+
+    <section class="tab-panel" id="tab-sda" role="tabpanel" aria-labelledby="shell-tabbtn-sda" tabindex="-1" hidden>
+{{include:sda-*}}
+    </section>
+
+    <section class="tab-panel" id="tab-pm" role="tabpanel" aria-labelledby="shell-tabbtn-pm" tabindex="-1" hidden>
+{{include:pm-*}}
+    </section>
+
+    <p class="filter-empty" id="shell-empty" hidden>No lesson matches your filter. Clear the search box to see all lessons.</p>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p>Study notes built from course slides, notebooks, quizzes and books, then extended with current practice. Check the references at the end of each subject.</p>
+  <p>Tip: print this page to save a clean PDF of the tab you are reading.</p>
+</footer>
+
+<button class="to-top" type="button" id="shell-top" aria-label="Back to top">&#8593;</button>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

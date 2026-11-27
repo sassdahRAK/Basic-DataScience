@@ -1,0 +1,11 @@
+column,expected_type,description,cleaning_guidance
+student_id,String,Unique student identifier (not guaranteed unique in raw file),Trim whitespace; investigate duplicates; do not silently discard collisions.
+age,Numeric,Student age in years,Teaching range 18-40; out-of-range values treated as invalid for this exercise.
+gender,Category,Gender label,Standardize casing and known abbreviations; retain Unknown if missing.
+province,Category,Province of residence,Trim whitespace and standardize capitalization.
+study_hours,Numeric,Self-reported study hours per day,Teaching range 0-24; invalid values investigated.
+attendance_pct,Numeric,Attendance percentage,Valid range 0-100.
+assignment_score,Numeric,Assignment score,Valid range 0-100.
+exam_score,Numeric,Exam score,Valid range 0-100.
+study_mode,Category,Study mode,"Normalize Online, In-person, Hybrid."
+final_result,Category,Recorded final result,Pass/Fail label; compare with recalculated score if appropriate.

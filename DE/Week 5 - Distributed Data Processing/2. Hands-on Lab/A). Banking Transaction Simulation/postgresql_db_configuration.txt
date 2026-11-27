@@ -1,0 +1,45 @@
+1. Login into PostgreSQL Docker
+
+docker exec -it postgres-lab bash
+
+
+2. Login into PostgreSQL Database as Super user
+
+psql -U postgres -d postgres
+
+
+3. Create New Database
+
+create database bank_db;
+
+
+4. Switch Connection from postres DB to bank_db DB
+
+\c bank_db
+
+
+5. Create New Schema
+
+create schema dwh;
+create schema audit;
+
+username: etl_user 
+password: elt_pass!#$%
+
+
+6. Grant Database Connection Privileges
+
+grant connect on database bank_db to etl_user;
+
+
+7. Grant Schema Privileges
+
+grant usage, create on schema dwh to etl_user;
+grant usage, create on schema audit to etl_user;
+
+
+8. Grant Table Privileges
+
+grant select, insert, update, delete on all tables in schema dwh to etl_user;
+grant select, insert, update, delete on all tables in schema audit to etl_user;
+

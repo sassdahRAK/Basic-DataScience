@@ -1,0 +1,155 @@
+student_id,age,gender,province,study_hours,attendance_pct,assignment_score,exam_score,study_mode,final_result
+STU001,21,Male, Takeo ,2,87.4,83.5,63,Online,Pass
+STU002,20,,Kampong Cham,2.3,74.9,83.3,71.1,In-person,Pass
+ STU003 ,25,Female,Phnom Penh,6.8,78.7,74.9,100,In-person,Pass
+STU004,21, Female ,Takeo,3.2,,90,72.7,Hybrid,Pass
+STU005,23,Female,Takeo,2.4,100,97,72.3,In-person,Pass
+STU067,19,Male,Phnom Penh,3.2,74.2,38,58.1,Online,Pass
+STU007,19, Female ,,3.8,100,77.9,68.7,Online,Pass
+STU008,24,Female,Kandal,3.9,79.2,61,59.3,In-person,Pass
+STU009,22,Male,Siem Reap,2.9,93.4,76.6,66.5,Online,Pass
+STU010,18,Male,Prey Veng,1.3,77.2,91.7,58.3, Hybrid ,Pass
+STU011,25,Male,Siem Reap,0.5,97.5,41.9,27.1,Online,Fail
+STU012,23,,PREY VENG,2.6,86.4,74,54.6, In-person ,Pass
+STU013,20,Male, Kampong Cham ,5.3,69.9,61.3,83.2,In-person,Pass
+STU014,20,Female,Takeo,0.2,100,59.8,62.4,In-person,Pass
+STU015,24,Male,Siem Reap,1.3,79.4,72.6,47.5,in-person,Pass
+STU016,25,Male,Siem Reap,4.2,,74.6,85.7,Hybrid,Pass
+STU017,20,Female,Siem Reap,4.5,83.8,76.1,72.9,Hybrid,Pass
+STU018,23,Female,Takeo,,100,85,83.7,Online,Pass
+STU019,20,Male,Battambang,5,98.9,74.7,88.7,Online,Pass
+STU020,25,Female,Kandal,four,83.9,74.5,120,In-person,Pass
+STU021,21,Female,Siem Reap,7.1,88.9,71.8,90.3,In-person,Pass
+STU022,26,Other,Kampong Cham,4.7,80,missing,92,Online,Pass
+STU023,24,Female,Prey Veng,2.7,88.7,95.4,62,Hybrid,Pass
+STU024,22,M,Kandal,3,68.3,,39.9,In-person,Fail
+STU025,24,Male,Takeo,5.5,58.6,87.4,81.5,In-person,Pass
+STU026,21,Female,Phnom Penh,2.5,100,78.9,70,Hybrid,Pass
+STU027,25,Female,Kandal,4.4,81.8,80.2,89.6,Hybrid,Pass
+STU028,,Male,Siem Reap,6,70.8,71.6,,Hybrid,Pass
+STU029,22,Male,kampong cham,1,77.8,78.5,70.5,IN-PERSON,Pass
+STU030,15,Female,Siem Reap,-3,65.3,65,52,In-person,Pass
+STU031,24,M,Siem Reap,1,88.7,70.5,63.4,,Pass
+STU032,19,Female,Takeo,,84.9,84.9,88.1,Hybrid,Pass
+STU033,18,Female,Siem Reap,,75.7,,55.3,Hybrid,Pass
+STU034,22,MALE,Siem Reap,2,64.5,100,59.9,Hybrid,Pass
+STU035,21,Female,Phnom Penh,,100,76.1,100,Hybrid,Pass
+STU036,21,Male,Siem Reap,4.1,91.2,93.4,85.6,Hybrid,Pass
+STU037,26,Male,Kandal,5.1,100,77.7,82.9,Hybrid,Pass
+STU038,23,Male,Kampong Cham,4.5,74.9,72.9,87,Online,Pass
+STU039,22,Female,Siem Reap,2.5,93.8,73,67.6,In-person,Pass
+STU040,21,Male,Kampong Cham,6.4,81.7,71.2,87.9,In-person,Pass
+STU041,19,Female,Kandal,3.4,72.6,86.1,66.8,Online,Pass
+STU042,18,Female,Kandal,3.5,84.7,66.7,74.9,ON-LINE,Pass
+STU043,24,Female,Siem Reap,4.3,91.6,76.7,,In-person,Pass
+STU044,18,Female,Prey Veng,6.2,97.2,69.7,89.2,Online,Pass
+STU045,18,Male,Kampong Cham,5.1,100,90.5,100,In-person,Pass
+STU046,25,Male,Kandal,4.6,100,82.6,120,Online,Pass
+ STU047 ,18,Female,,-3,,79.5,73.1,Hybrid,Pass
+ STU048 ,23,Male,,3.5,51.4,85.1,62.5,In-person,Pass
+STU049,24,Female,Prey Veng,,94.2,92.9,68.2,,Pass
+STU050,19,Male,Prey Veng,3,69.5,84.7,55.7,,Pass
+STU109,22,FEMALE,,2.3,96.4,73.1,61.9,Online,Pass
+STU052,20,Female,Kampong Cham,,99.2,80.5,81.6,Online,Pass
+STU053,18,Female,prey veng,7,86.7,69.2,73.8,Hybrid,Pass
+STU054,23,Female,Battambang,3.5,98.9,73.8,64,in person,Pass
+STU055,21,Male,Prey Veng,3.4,81.7,73.8,75.1,Hybrid,Pass
+STU056,18,Female,Kampong Cham,3.6,65.1,69.3,55.2,in person,Pass
+STU057,21,Male,Kampong Cham,4.9,89.4,89.1,100,In-person,Pass
+ STU058 ,20,Male,Kampong Cham,7.7,92.1,75.9,100,in person,Pass
+STU059,25,Female,Prey Veng,5.3,89.4,88.6,94.7,,Pass
+STU060,18,Female,Siem Reap,2.5,71.7,,71.7,Online,Pass
+STU061,20,Female,Kandal,2.9,83.7,76.9,83.7,In-person,Pass
+STU062,18,MALE,Kampong Cham,2.1,100,73.2,73.2,In-person,Pass
+STU063,25,Male,Takeo,5.3,,57.3,76,Online,
+STU064,23,Female,,-3,70.2,83,93.6,Hybrid,Pass
+STU065,24,,Kandal,1.1,95.1,88.2,69,In-person,Pass
+STU066,21,Female,Kandal,4.8,88.2,87.7,92.5,online,Pass
+STU067,19,Male,Prey Veng,2.1,76.9,72.4,39.8,Online,Pass
+STU068,22,Male,Kampong Cham,1.7,88.3,105,46.2,Hybrid,Pass
+STU069,22,male,Battambang,4.5,88.4,83.9,77.2,In-person,Pass
+ STU070 ,26,Male,Takeo,1.7,84,56.3,-2,Hybrid,Pass
+STU071,22,Female,Phnom Penh,4.6,95.8,76.3,93,Online,Pass
+STU072,,Male,Battambang,7.9,100,63.9,100,hybrid,Pass
+STU073,22,Male,Kandal,2,91.5,79.7,53,In-person,Pass
+STU074,24,Female,Battambang,5.8,63.8,83.4,76.8,In-person,Pass
+STU075,24,male,,2.4,93.1,100,96.1,hybrid,Pass
+STU076,15, Male ,Kampong Cham,6.1,87.9,79.6,,Hybrid,Pass
+STU077,25,Female,Kampong Cham,2.8,76.5,77.6,,Hybrid,Pass
+STU078,19,Male, Siem Reap ,1.8,90.2,83.6,69.8,Online,Pass
+STU079,21,Female,Battambang,5.3,,100,100,Hybrid,
+STU080,23,Male,Kampong Cham,4.8,73.5,80.8,68.9,In-person,Pass
+STU081,20,Male,Takeo,4.2,59.8,79,78.3,In-person,Pass
+STU082,18,Female,Kampong Cham,1.5,89.9,62.9,85.8,Online,Pass
+STU083,24,Female,Takeo,2.1,92.2,89.9,62.5,Hybrid,Pass
+STU084,22, Female ,Kandal,3.9,72.5,74.8,,Hybrid,Pass
+STU085,25,Female,Kampong Cham,3.1,-5,83.3,76.5,In-person,Pass
+STU086,22,Male,Phnom Penh,4.2,92.3,58.4,-2,Hybrid,Pass
+STU087,20,Female,Siem Reap,1.8,75.4,78.5,145,Hybrid,Pass
+STU088,25,Male,battambang,6.9,100,95.2,100,Hybrid,Pass
+STU089,18,Female,Prey Veng,5,62.1,68.4,65.4,Hybrid,Pass
+STU090,26,Male,Siem Reap,5.6,87.4,53.5,83.1,IN-PERSON,Pass
+STU091,24,Female,Takeo,2.4,84.9,80,,Online,Pass
+STU092,25,Female,siem reap,6.4,77,51.5,84.2,In-person,Pass
+STU093,25,Male,Siem Reap,4.6,80.5,76.4,97.1,Online,Pass
+STU094,18,Female,Takeo,1,110,71.2,84,In-person,Pass
+STU095,18,Male,Kampong Cham,,51.8,74.1,56.2,In-person,Pass
+STU096,26,Female,,0.9,80,58.5,59.8,Hybrid,Pass
+STU097,19,Female,PREY VENG,6.3,76.4,83.8,,Hybrid,Pass
+STU098,19,Other, Battambang ,3,60.7,63,49,ON-LINE,Pass
+STU099,22,Male,Battambang,5.9,110,72.3,77.1, In-person ,Pass
+STU100,18,Female,Kampong Cham,4.6,56.7,56.3,,In-person,Pass
+STU101,21,Female,Phnom Penh,1.5,86.7,85.5,51.4,In-person,Pass
+STU102,20,Male,Battambang,3.7,92.3,69.2,63.9,Hybrid,Pass
+STU103,25,Male,Battambang,3.3,68.8,78.1,82.2,Hybrid,Pass
+STU104,18,Female,Takeo,3.3,76.6,90.2,100,In-person,Pass
+STU105,22,Female,Siem Reap,4.2,110,,80.1,In-person,Pass
+STU106,24,M,Phnom Penh,5.4,76.6,92.6,81.9,Online,Pass
+STU057,24,Female,Siem Reap,4.4,86.6,47.1,68,Hybrid,Pass
+STU108,21,Male,BATTAMBANG,2.8,93.9,79.4,86.5,Hybrid,Pass
+STU109,22,Male,Takeo,3.9,75.4,90,79.2,Online,Pass
+STU110,21,Male,Kampong Cham,3.3,82.7,74.7,59.3,Hybrid,Pass
+STU111,25,Female,Takeo,2.6,100,82.7,,Online,Pass
+STU112,19,Female,Battambang,6.2,52.6,73.9,,In-person,Pass
+STU113,19,Male,Prey Veng,1.2,98.1,84.3,74.9,Online,Pass
+STU114,,Female,Takeo,,65,65.9,59.5,In-person,Pass
+STU115,18,Male,Kampong Cham,2.2,N/A,,28.7,Online,Fail
+STU116,21,Male,Battambang,4.2,94.6,83.8,78.4,In-person,Pass
+STU117,26,Male,Kampong Cham,3,61.9,81.6,57.2,Online,Pass
+STU118,26,Male,Battambang,0.2,65.8,70.8,30.1,In-person,Fail
+STU119,19,Male,Takeo,4.7,74.5,100,90.3,Online,Pass
+STU120,18,Female,Phnom Penh,2.7,84.1,54.6,68,ONLINE,
+STU121,19,Female,Kampong Cham,4.8,91.4,83.7,63.3,Online,Pass
+STU122,23,Male,Prey Veng,4.1,68.2,missing,67,Hybrid,Pass
+STU123,15,Female,Battambang,2,75.2,68,49.1,,Pass
+STU124,20,Male,Kandal,4.7,,67,84.3,In-person,Pass
+STU125,24,Male,Phnom Penh,,73,48.8,39.6,Hybrid,Fail
+STU126,21,Male,Battambang,5.6,65.2,,68.4,ON-LINE,Pass
+STU127,21,Female,Kandal,3.3,85.1,82,81,Hybrid,Pass
+STU128,24,M,Kandal,2.7,80.5,86.9,64.8,Hybrid,Pass
+STU129,18,Female,Siem Reap,6.9,85.3,63.7,100,Online,Pass
+STU130,24,Female,Takeo,4.9,,,88.4,In-person,Pass
+STU131,19,Male,Kampong Cham,4,95,86.3,70.7,Online,Pass
+STU132,19,Male,Siem Reap,5.7,82.4,-10,85.5,Hybrid,Pass
+STU133,20,Female,Kampong Cham,5.6,72,75.7,100,In-person,Pass
+STU134,26,MALE,Phnom Penh,4.1,79.3,97.1,95,In-person,Pass
+STU135,19,Female,Prey Veng,4.8,86.8,81.2,100,Hybrid,Pass
+STU136,25, Female ,Battambang,3.2,100,67.2,74.9,In-person,Pass
+STU137,25,Male,Kandal,3.3,79,71.6,73.2,Hybrid,Pass
+STU138,26,Other, Kandal ,7.1,87.3,100,100,Hybrid,Pass
+STU139,18,Female,Kampong Cham,4.1,97.4,56.7,54.8,Hybrid,Pass
+STU140,42,Female,Battambang,4,98.7,66.4,65.5,Hybrid,Pass
+STU141,25,Female,Phnom Penh,1,77.2,67.5,36.2,Online,Fail
+STU142,19,Female,Phnom Penh,1.5,78.7,,53.1,Online,Pass
+STU143,24,Female,Phnom Penh,2.9,71.6,66.5,69.4,Online,Pass
+STU144,20,Male,Battambang,6,64,64,86,Online,Pass
+STU145,19,Male,Prey Veng,1.1,81.9,70.8,44.6,In-person,Pass
+STU146,,Female,Siem Reap,0.4,75.1,94.6,72.3,HYBRID,Pass
+STU147,21,Male,,4.5,92.6,52.6,54.4,In-person,Pass
+STU148,25,Male,kandal,5.7,77.9,73.8,100,In-person,Pass
+STU149,18,Female,BATTAMBANG,2.7,81.1,74.6,79.3,Online,Pass
+STU150,26,Male,Prey Veng,3.8,81.9,68.9,62.8,IN-PERSON,Pass
+STU122,23,Male,Prey Veng,4.1,68.2,missing,67,Hybrid,Pass
+STU013,20,Male, Kampong Cham ,5.3,69.9,61.3,83.2,In-person,Pass
+STU079,21,Female,Battambang,5.3,,100,100,Hybrid,
+STU121,19,Female,Kampong Cham,4.8,91.4,83.7,63.3,Online,Pass

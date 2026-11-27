@@ -1,0 +1,39 @@
+/** MariaDB Database **/
+
+1. Login into MariaDB Docker
+
+docker exec -it mariadb-lab bash
+
+
+2. Login into MariaDB Database as Super user
+
+mariadb -u root -p  
+
+PwD: maria#root!
+
+
+3. Create New Database
+
+create database if not exists maria_db;
+
+
+4. Switch Database maria_db DB
+
+use maria_db;
+
+
+username: etl_user
+password: elt_pass!#$%
+
+
+5. Grant Database Connection Privileges
+
+grant select, insert, update, delete on maria_db.* to 'etl_user'@'%';
+grant create, alter, drop, index on maria_db.* to 'etl_user'@'%';
+
+
+6. Grant Table Privileges
+
+grant select, insert, update, delete on maria_db.customers to 'etl_user'@'%';
+grant select, insert, update, delete on maria_db.accounts to 'etl_user'@'%';
+grant select, insert, update, delete on maria_db.transactions to 'etl_user'@'%';

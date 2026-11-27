@@ -1,0 +1,20 @@
+{
+  "cells": [
+    {
+      "kind": "markdown",
+      "text": "# C++ Vectors & Loops Notes\nA `std::vector` is a dynamic array that automatically resizes when new elements are added.\n* **Header required:** `#include <vector>`\n* **Time complexity:** $O(1)$ amortized for `push_back()`"
+    },
+    {
+      "kind": "code",
+      "text": "#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<int> scores = {85, 92, 78};\n    scores.push_back(95);\n    std::cout << \"Added score! Total items: \" << scores.size() << std::endl;\n    return 0;\n}"
+    },
+    {
+      "kind": "markdown",
+      "text": "## Calculating the Average\nNext, we loop through `scores` using a range-based `for` loop (`for (int s : scores)`) to compute the average.\n"
+    },
+    {
+      "kind": "code",
+      "text": "#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<int> scores = {85, 92, 78, 95};\n    double sum = 0;\n    for (int s : scores) {\n        sum += s;\n    }\n    std::cout << \"Average score: \" << (sum / scores.size()) << std::endl;\n    return 0;\n}\n"
+    }
+  ]
+}
